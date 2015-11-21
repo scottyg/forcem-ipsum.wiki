@@ -1,8 +1,8 @@
-Install Via npm
+# Install via [npm] (https://www.npmjs.com/package/forcem-ipsum)
 
 `$ npm install forcem-ipsum`
 
-Usage
+# Usage
 
 `var ipsum = new forcem(option, limit);`
 
