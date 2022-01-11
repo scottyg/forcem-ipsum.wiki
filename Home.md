@@ -6,7 +6,12 @@
 
 `var ipsum = new forcem(option, limit);`
 
-Option is a string. Can be "episode 1, episode 4, episode 5, episode 6, episode 7"
+Option is a string. 
+* episode 1
+* episode 4
+* episode 5
+* episode 6
+* episode 7
 
 Limit is an integer.
 
